@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Bar Compass",
+    "slug": "bar-compass",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "barcompass",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.barcompass.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Bar Compass использует геопозицию, чтобы показывать направление до ближайшего открытого заведения."
+      }
+    },
+    "android": {
+      "package": "com.barcompass.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Bar Compass использует геопозицию, чтобы показывать направление до ближайшего открытого заведения."
+        }
+      ]
+    ]
+  }
+}
+
